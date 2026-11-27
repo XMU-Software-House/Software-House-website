@@ -18,7 +18,10 @@ export default defineConfig({
 				},
 				{
 					label: '加入我们',
-					items: [{ autogenerate: { directory: 'reference' } }],
+					items: [
+						{ label: '加入我们', slug: 'reference/example' },
+						{ label: '2026年软件学社干事纳新面试', slug: 'reference/2026-ganshi-naxin-mianshi' },
+					],
 				},
 			],
 		}),
