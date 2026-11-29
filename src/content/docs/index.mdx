@@ -8,10 +8,10 @@ hero:
     file: ../../assets/logo.png
   actions:
     - text: 社团简介
-      link: /guides/example/
+      link: /about/about
       icon: right-arrow
     - text: 加入我们
-      link: /reference/example
+      link: /join-us/join-us
       icon: right-arrow
 ---
 
@@ -20,6 +20,12 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 ## 了解我们
 
 <CardGrid stagger>
+	<Card title="2026年软件学社干事纳新录用名单" icon="open-book">
+		[7 人](/join-us/2026-officer-recruitment-list)成为软件学社的新干事。
+	</Card>
+  <Card title="2026年社团文化节（翔安场）" icon="open-book">
+		您可以在 12 月 6 日前往翔安校区一期田径场 **19 号摊位**了解本社团。
+	</Card>
 	<Card title="Python 语言积分赛" icon="pencil">
 		厦门大学 Python 语言积分赛的前身是本社团在 2008—2025 年举办的 C 语言积分赛，将在 2026 年 12 月举办第一届。
 	</Card>
@@ -27,6 +33,6 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 		第十八届厦门大学软件设计大赛将在 2027 年举办，敬请关注。
 	</Card>
 	<Card title="加入我们" icon="open-book">
-		[加入我们](reference/example)吧！
+		[加入我们](/join-us/join-us)吧！
 	</Card>
 </CardGrid>
